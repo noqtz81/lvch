@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "title": "2026 문학의 밤",
+      "date": "2026-12-27",
+      "photos": [
+        "/img/gallery/p9_1.jpg",
+        "/img/gallery/p9_2.jpg",
+        "/img/gallery/p9_3.jpg",
+        "/img/gallery/p9_4.jpg",
+        "/img/gallery/p9_5.jpg",
+        "/img/gallery/p9_6.jpg"
+      ]
+    },
+    {
       "title": "리빙처치 시즌1 남양주 다산 르포렘하우스",
       "date": "2026-02-23",
       "photos": [
